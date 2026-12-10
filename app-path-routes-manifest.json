@@ -1,0 +1,13 @@
+{
+  "/(auth)/sign-in/page": "/sign-in",
+  "/(auth)/sign-up/page": "/sign-up",
+  "/(portal)/admin/page": "/admin",
+  "/(portal)/admin/requests/[id]/page": "/admin/requests/[id]",
+  "/(portal)/dashboard/page": "/dashboard",
+  "/(portal)/requests/[id]/page": "/requests/[id]",
+  "/(portal)/requests/new/page": "/requests/new",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/auth/callback/route": "/auth/callback",
+  "/page": "/"
+}
